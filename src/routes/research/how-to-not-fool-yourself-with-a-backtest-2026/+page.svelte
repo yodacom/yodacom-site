@@ -12,7 +12,15 @@
 
 <!-- Article header -->
 <section class="border-b border-rule/60 bg-topo">
-	<div class="relative mx-auto max-w-3xl px-6 py-20 sm:py-24">
+	<div class="relative mx-auto max-w-3xl px-6 pb-8 pt-8 sm:pt-12">
+		<!-- Back link -->
+		<a
+			href="/research"
+			class="mb-8 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-light transition hover:text-navy-deep"
+		>
+			<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 12l-4-4 4-4"/></svg>
+			Back to Research
+		</a>
 		<div class="fade-up eyebrow mb-5 flex items-center gap-3">
 			<span class="rule-ochre"></span>
 			Yodacom Research &middot; Thought Leadership &middot; November 2026
@@ -23,27 +31,17 @@
 		<p class="fade-up d3 mb-1 text-base italic leading-relaxed text-slate">
 			By Yodacom Research
 		</p>
-		<p class="fade-up d3 mb-6 text-sm text-slate/70">
+		<p class="fade-up d3 mb-8 text-sm text-slate/70">
 			Published: 2026-11-27
 		</p>
+		<div class="not-prose">
+			<img src="/research/how-to-not-fool-yourself-with-a-backtest-2026/hero.png" width="1600" height="900" alt="Many faint lines spreading from one starting point. One line is highlighted and circled, labelled 'the one you show'. The rest are labelled 'the ones you ran'." class="h-auto w-full rounded border border-rule" />
+		</div>
 	</div>
 </section>
 
 <!-- Article body -->
-<article class="mx-auto max-w-3xl px-6 py-16">
-
-	<!-- Back link -->
-	<a
-		href="/research"
-		class="mb-12 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-light transition hover:text-navy-deep"
-	>
-		<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 12l-4-4 4-4"/></svg>
-		Back to Research
-	</a>
-
-	<div class="mb-12 not-prose">
-		<img src="/research/how-to-not-fool-yourself-with-a-backtest-2026/hero.png" width="1600" height="900" alt="Many faint lines spreading from one starting point. One line is highlighted and circled, labelled 'the one you show'. The rest are labelled 'the ones you ran'." class="h-auto w-full rounded border border-rule" />
-	</div>
+<article class="mx-auto max-w-3xl px-6 pb-16 pt-10">
 
 	<section class="mb-14">
 		<p class="mb-5 text-base leading-relaxed text-slate">
