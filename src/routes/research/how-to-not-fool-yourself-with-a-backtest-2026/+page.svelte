@@ -41,6 +41,10 @@
 		Back to Research
 	</a>
 
+	<div class="mb-12 not-prose">
+		<img src="/research/how-to-not-fool-yourself-with-a-backtest-2026/hero.png" width="1600" height="900" alt="Many faint lines spreading from one starting point. One line is highlighted and circled, labelled 'the one you show'. The rest are labelled 'the ones you ran'." class="h-auto w-full rounded border border-rule" />
+	</div>
+
 	<section class="mb-14">
 		<p class="mb-5 text-base leading-relaxed text-slate">
 			Flip a coin ten times. You might get seven heads. Now take a hundred coins and flip each one ten times. One of them will probably land heads nine times. Nobody would call that coin special. It was luck.
